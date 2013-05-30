@@ -1,4 +1,4 @@
-Synthesis is a development framework for Sitecore CMS that enables developing more reliable and maintainable sites in less time than traditional Sitecore development. It is a strongly typed template object generator that’s easily understandable for developers with either a Sitecore or traditional .NET background. It neatly integrates with [Blade](/isitedesign/Blade), a presentation framework that enables decoupled renderings and use of Razor syntax.
+Synthesis is a development framework for Sitecore CMS that enables developing more reliable and maintainable sites in less time than traditional Sitecore development. It is a strongly typed template object generator that’s easily understandable for developers with either a Sitecore or traditional .NET background. It neatly integrates with [Blade](/kamsar/Blade), a presentation framework that enables decoupled renderings and use of Razor syntax.
   
 Some key features:
 * Synthesis is designed with the developer's user experience in mind. Strong typing, IntelliSense support, and a simple but powerful configuration model allow you to start out easily but customize as deep as you need without resorting to hacks.
