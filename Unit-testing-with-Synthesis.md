@@ -23,3 +23,7 @@ It's very easy to add a public interface to a field type mapping; you simply add
 ## New testing package
 
 There is now a Synthesis.Testing package on NuGet that contains some dummy field type implementations to help you write cleaner mocks of Synthesis item types. The `TestTestField` class referred to in the Moq example above is part of the testing package.
+
+## Unit testing with Sitecore MVC
+
+[Martijn Bos](https://twitter.com/martijn_b0s) has written a [blog post](http://www.martywoods.nl/unit-testing-sitecore-mvc-its-easy-when-using-synthesis/) about using Synthesis' testing capabilities with [Sitecore MVC](http://www.youtube.com/watch?v=i3Mwcphtz4w)
