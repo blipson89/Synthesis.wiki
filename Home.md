@@ -1,4 +1,4 @@
-Synthesis is a development framework for Sitecore CMS that enables developing more reliable and maintainable sites in less time than traditional Sitecore development. It is a strongly typed template object generator that’s easily understandable for developers with either a Sitecore or traditional .NET background. It neatly integrates with [Blade](/kamsar/Blade), a presentation framework that enables decoupled renderings and use of Razor syntax.
+Synthesis is a development framework for Sitecore CMS that enables developing more reliable and maintainable sites in less time than traditional Sitecore development. It is a strongly typed template object generator that’s easily understandable for developers with either a Sitecore or traditional .NET background.
   
 Some key features:
 * Synthesis is designed with the developer's user experience in mind. Strong typing, IntelliSense support, and a simple but powerful configuration model allow you to start out easily but customize as deep as you need without resorting to hacks.
@@ -29,4 +29,3 @@ Some key features:
 * Thanks to the whole ISITE Design tech team for invaluable design conversations, commentary, patches, and real-world testing
 * The Sitecore 7 dev team, especially [Tim Ward](https://twitter.com/jerrong), [Martin Hyldahl](https://twitter.com/Hyldahl), [Stephen Pope](https://twitter.com/stephenpope), and [Alex Shyba](https://twitter.com/alexshyba) for their help leading me down the right paths and fixing bugs in Sitecore 7 so I could make the mapping work right in Synthesis
 * Thanks to [Robin Hermanussen](https://twitter.com/knifecore)'s [Compiled Domain Model](http://hermanussen.eu/sitecore/CompiledDomainModel/Documentation/default.htm) for the idea of checking if the model is in sync with Sitecore
-* Thanks to [Mike Edwards](https://twitter.com/mikeedwards83) (et al.) [Glass Mapper](https://github.com/Glass-lu/Glass.Sitecore.Mapper) for some ideas around Razor
