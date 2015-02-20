@@ -4,7 +4,7 @@ One of Synthesis’ most powerful capabilities is the ability to validate and se
 Synthesis uses a .NET HTTP Module (see the installation section) to provide on-startup synchronization checks. These checks, and what to do with a desynchronization is found, are configured in the `App_Config/Synthesis.config` file. The comments in the config file explain the various options and their working. If you do not want to use on-startup synchronization checks, you may remove the HTTP Module safely from your Web.config.
 
 ## On-Demand Synchronization and Rebuild with the Control Panel
-Synthesis uses a .NET HTTP Handler to provide a simple “control panel.” By default this control panel may be accessed at `/synthesis.axd` but you can customize the handler definition to change the URL. This control panel allows you to view a graphical version of the synchronization status and trigger a forced rebuild of the generated code whenever you want.
+Synthesis uses a Sitecore pipeline processor to provide a simple “control panel.” By default this control panel may be accessed at `/synthesis.aspx` but you can customize the processor definition to change the URL. This control panel allows you to view a graphical version of the synchronization status and trigger a forced rebuild of the generated code whenever you want.
 
 Note: if dynamic debug compilation is disabled, the option to rebuild the objects will be removed. This is because it is never a good idea to rebuild outside of a local development environment.
 
