@@ -1,6 +1,3 @@
-### I'm getting a "parameter 'field' cannot be null" error
-This usually indicates either a template has not been published (e.g. add a field, generate templates, but don't publish). The error is caused by a template field that the model expects to exist not being present on the item.
-
 ### There should be an interface for my template but there doesn’t seem to be?
 Check to make sure that the template is either included or that it is inherited by a template that is included.
 
