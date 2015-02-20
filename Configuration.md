@@ -1,4 +1,8 @@
-Synthesis has one place for configuration: the Synthesis.config file located in your web site’s App_Config/Include folder. This file’s primary purpose is to configure the implementations used for Synthesis’ Provider Model, and the parameters for each provider. The Provider Model is how Synthesis allows customization of its behaviors, such as which templates get objects generated for them or how to translate a Sitecore field name into a Synthesis field type.
+Synthesis has one place for configuration: the Synthesis.*.config files located in your web site’s App_Config/Include folder. This file’s primary purpose is to configure the implementations used for Synthesis’ Provider Model, and the parameters for each provider. The Provider Model is how Synthesis allows customization of its behaviors, such as which templates get objects generated for them or how to translate a Sitecore field name into a Synthesis field type.
+
+## Config Overview
+
+Synthesis can have up to 4 config files. `Synthesis.config` belongs everywhere. `Synthesis.ControlPanel.config` and `Synthesis.Startup.config` can be removed in a CD environment. `Synthesis.Mvc.config` is for Sitecore MVC sites.
 
 Out of the box Synthesis comes with a set of very flexible providers. These providers are configurable by using the very powerful configuration grammar Sitecore provides. **The stock Synthesis.config file includes all possible parameters for each standard provider and is heavily commented. This document won’t be covering each parameter in detail, so make sure to look over the configuration file.** If you choose to implement your own provider, you may implement a different set of parameters.
 Synthesis has five different types of provider. Let’s take a closer look at each one.
