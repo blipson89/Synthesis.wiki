@@ -17,7 +17,7 @@ Some key features:
 * [Working with Template Objects](wiki/Working-with-Template-Objects)
 * [Using Sitecore 7 LINQ with Synthesis](wiki/using-linq)
 * [Keeping your Template Objects Synchronized with Sitecore](wiki/Keeping-your-Template-Objects-Synchronized-with-Sitecore)
-* [Using Synthesis with Blade](wiki/using-synthesis--with-blade)
+* [Using Synthesis with Blade](wiki/using-synthesis-with-blade)
 * [Unit Testing with Synthesis](/kamsar/Synthesis/wiki/Unit-testing-with-Synthesis)
 * [Best Practices](wiki/Best-Practices)
 * [FAQ](wiki/FAQ)
